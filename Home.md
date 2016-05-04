@@ -5,6 +5,6 @@ One such player on Windows is: http://www.cortona3d.com/cortona3dviewer
 Many other players and information can be found here: http://www.web3d.org/x3d-resources/content/examples/X3dResources.html
 
 Here are some screenshots of what the game looks like:
-![shot 1](../blob/master/shot1.gif)
+![shot 1](https://raw.githubusercontent.com/delrocco/pac3Dvrml/master/shot1.gif)
 
 
