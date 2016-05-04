@@ -7,7 +7,7 @@ http://www.cortona3d.com/cortona3dviewer<br>
 Many other players and information can be found here:<br>
 http://www.web3d.org/x3d-resources/content/examples/X3dResources.html
 
-Here are some screenshots of what the game looks like:<br><br>
-![shot 1](https://raw.githubusercontent.com/delrocco/pac3Dvrml/master/shot1.gif)
+Here are some screenshots of what the game looked like back in 1999:<br><br>
+![shot 1](../master/shot1.gif)
 
 
